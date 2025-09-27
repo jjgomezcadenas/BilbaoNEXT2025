@@ -1,0 +1,113 @@
+
+%%%%%
+\begin{frame}{The challenge for $\beta\beta0\nu$ experiments}
+
+\begin{columns}
+ \column{0.50\textwidth}
+ \includegraphics[scale=0.35]{fig/SensiHD.png}
+ 
+\column{0.50\textwidth}
+$\bullet~$ Full exploration of the IH requires large exposures and tiny backgrounds. 
+
+$\bullet~$ A Xe detector with an efficiency of 30\% requires $\sim 50$ kton$\cdot$ year to reach  $\tonu \sim 3.5 \times 10^{27} (10^{28})$, for a background of  $\sim \leq 1 (0.1)$/ton/year in the ROI (1 FWHM). Notice the law of diminished returns here. Gaining a factor 3 in sensitivity to lifetime requires reducing backgrounds by one order of magnitude. 
+
+$\bullet~$ This implies (multi)-ton fiducial masses, long exposures (which in turn requires high stability), and detectors with high rejection power and ultra-low radioactive budgets. 
+
+\end{columns}
+\end{frame}
+
+
+%%%%%%
+
+%\begin{frame}{HPXe EL TPC}
+%
+%\includegraphics[width=0.45\textwidth]{fig/PrincipleOfOperation.png}
+%\includegraphics[width=0.50\textwidth]{fig/symetric.jpeg}
+%
+%$\bullet~$ NEXT-100 (left): an asymmetric TPC with PMTs to measure \so\ and \st\ (energy and \tz) and a Sparse Silicon Plane (SSP) to reconstruct electron tracks. Operates with pure Xenon.  
+%
+%$\bullet~$ NEXT-HD (right): a symmetric TPC with BFD to measure \so\ and \st\ (energy and \tz) and a Dense Silicon Plane (DSP) to measure \st\ (energy) and reconstruct electron tracks. Can operate with Xe-He mixture (reduced diffusion). 
+%
+
+%\end{frame}
+
+\begin{frame}{The NEXT concept: A HPXe EL TPC}
+
+\begin{columns}
+\column{0.50\textwidth}
+\includegraphics[scale=0.20]{fig/nextpo.png}
+
+\url{https://arxiv.org/abs/1202.0721}
+
+ \column{0.50\textwidth}
+$\bullet~$ Primary scintillation \so\ signals the start-of-the-event, \tz.
+
+$\bullet~$ Secondary scintillation \st\  measures the energy of the event (energy plane, PMTs).
+
+$\bullet~$ Position in $z$ obtained from time difference between \so\ an \st. A measurement of \tz\ is essential to fiducialize the events and remove the large rate of background events that accumulate at the electrodes, and to correct for charge losses occurring during charge drift. Without such corrections, the performance of the detector both in terms of background rate and resolution is seriously compromised.
+
+ $\bullet~$ Position in $x,y$ obtained from position and amplitudes of SiPMs (tracking plane).
+ \end{columns}
+\end{frame}
+
+\begin{frame}{Energy resolution in an EL TPC}
+\begin{columns}
+\column{0.60\textwidth}
+\includegraphics[scale=0.20]{fig/resolution_15_bar.png}
+
+ \column{0.40\textwidth}
+
+$\bullet$~Figure shows the EL yield and energy resolution, $R_E$ as a function of the reduced electric field of a HPXe EL TPC operating at 10 bar for the energy corresponding to \qbb. Notice that $R(Fano)$~is constant, $R(EL)$~is essentially negligible and $R(EP)$~improves quickly with the reduced field E/P. A typical value of operation for
+E/P is such that $R(Fano) = R(EL)$ ($E/P \sim 2$). The combined resolution at this value
+is around 0.5\% FWHM and the yield around $500$ photons per electron. Increasing $E/P$ results in very little resolution improvement.
+\end{columns}
+\end{frame}
+
+%%%%
+\begin{frame}{The Topological Signature in an HPXe }
+
+%\begin{columns}
+%\column{0.50\textwidth}
+\includegraphics[scale=0.25]{fig/idealtopo.png}
+
+
+% \column{0.50\textwidth}
+$\bullet~$ In an HPXe at moderate pressures (5-20) bar, electrons leave a very distinctive signature. They are ``single head worms". The tail of the worm is the mip trajectory, while the head corresponds to the high energy deposit at the end of the range (Bragg peak). Double electrons, instead, have ``two heads".  
+
+%$\bullet~$ The capability to reconstruct the electron(s) trajectory implies that in an HPXe one does not have ``pileup background'' (e.g., overlap of two signals coming from a chain decay) as in dense calorimeters. This, combined with the fiducialization of the volume that allows the S1 implies that only gammas which produce a photoelectric or Compton electron in the gas, with \qbb\ energy are relevant. 
+
+%\end{columns}
+\end{frame}
+
+
+\begin{frame}{Topology and background rejection}
+
+\begin{columns}
+\column{0.60\textwidth}
+\includegraphics[scale=0.25]{fig/geom_rejection.png}
+
+
+ \column{0.40\textwidth}
+$\bullet~$ 1) Many gammas simply do not interact in the gas; 2) any interaction not fully contained in the gas is rejected by the fiducial condition; 3) topology condition (worm with two heads) eliminates multiple side and pileup events. 
+
+$\bullet~$ The only potential background is single electros in they ``fake'' the double-head signature 
+
+\end{columns}
+\end{frame}
+
+\begin{frame}{Diffusion and the blurring of the topological signature}
+\begin{columns}
+\column{0.60\textwidth}
+\includegraphics[scale=0.27]{fig/diffusion.png}
+
+ \column{0.40\textwidth}
+
+$\bullet~$ Diffusion in pure xenon is large, with $D_T \sim {\rm 10~mm}/\sqrt{L}$, and
+$D_L \sim {\rm 3~mm}/\sqrt{L}$, where $L$~is the drift length in meters. As a consequence, the ionisation electrons produced by tracks located at relatively long distances from the anode will have spread considerably both in the longitudinal and transverse coordinates, and the resulting reconstructed image of the track will be consequently blurred. 
+%This undesirable effect can be limited by using mixtures that add a quencher capable of cooling the diffusion electrons and therefore reduce the diffusion.
+%Alas, all known quenchers also absorb the scintillation light emitted by xenon, introducing the problems discussed above. The problem and potential solutions is discussed in section XX.
+
+ \end{columns}
+\end{frame}
+
+
